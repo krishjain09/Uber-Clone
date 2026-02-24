@@ -14,6 +14,6 @@ router.get('/test',(req, res)=>{
     )
 })
 
-router.use('/register',authRother)
+router.use('/auth',authRother)
 
 export default router;
